@@ -1,7 +1,7 @@
 {
  "volleyball-girls-varsity": {
   "label": "2026",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "games": [
    {
     "date": "2026-09-14",
@@ -23,7 +23,7 @@
  },
  "volleyball-girls-jv": {
   "label": "2026",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "games": [
    {
     "date": "2026-08-18",
@@ -173,7 +173,7 @@
  },
  "volleyball-girls-ms": {
   "label": "2026",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "games": [
    {
     "date": "2026-08-18",
@@ -315,7 +315,7 @@
  },
  "basketball-varsity-boys": {
   "label": "2026-27",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "games": [
    {
     "date": "2026-11-07",
@@ -366,6 +366,14 @@
     "score": null
    },
    {
+    "date": "2026-12-15",
+    "time": "5:30PM",
+    "ha": "home",
+    "opp": "Cornerstone Christian Academy",
+    "res": null,
+    "score": null
+   },
+   {
     "date": "2027-01-04",
     "time": "6:45PM",
     "ha": "home",
@@ -380,12 +388,20 @@
     "opp": "SHHA",
     "res": null,
     "score": null
+   },
+   {
+    "date": "2027-01-29",
+    "time": "6:30PM",
+    "ha": "away",
+    "opp": "Cornerstone Christian Academy",
+    "res": null,
+    "score": null
    }
   ]
  },
  "basketball-jv-boys": {
   "label": "2026-27",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "games": [
    {
     "date": "2026-11-07",
@@ -428,14 +444,6 @@
     "score": null
    },
    {
-    "date": "2026-12-15",
-    "time": "5:30PM",
-    "ha": "home",
-    "opp": "Cornerstone Christian Academy",
-    "res": null,
-    "score": null
-   },
-   {
     "date": "2027-01-15",
     "time": "7:00PM",
     "ha": "home",
@@ -456,14 +464,6 @@
     "time": "5:30PM",
     "ha": "away",
     "opp": "Alpha Academy",
-    "res": null,
-    "score": null
-   },
-   {
-    "date": "2027-01-29",
-    "time": "6:30PM",
-    "ha": "away",
-    "opp": "Cornerstone Christian Academy",
     "res": null,
     "score": null
    },
@@ -511,7 +511,7 @@
  },
  "basketball-ms-boys": {
   "label": "2026-27",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "games": [
    {
     "date": "2026-11-16",
@@ -685,7 +685,7 @@
  },
  "volleyball-boys-varsity": {
   "label": "2027",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "games": [
    {
     "date": "2027-03-11",

@@ -1,7 +1,7 @@
 {
  "volleyball-girls-varsity": {
   "label": "2026",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "games": [
    {
     "date": "2026-09-14",
@@ -23,7 +23,7 @@
  },
  "volleyball-girls-jv": {
   "label": "2026",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "games": [
    {
     "date": "2026-08-18",
@@ -173,7 +173,7 @@
  },
  "volleyball-girls-ms": {
   "label": "2026",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "games": [
    {
     "date": "2026-08-18",
@@ -315,7 +315,7 @@
  },
  "basketball-varsity-boys": {
   "label": "2026-27",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "games": [
    {
     "date": "2026-11-07",
@@ -401,7 +401,7 @@
  },
  "basketball-jv-boys": {
   "label": "2026-27",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "games": [
    {
     "date": "2026-11-07",
@@ -424,8 +424,8 @@
     "time": "5:45PM",
     "ha": "home",
     "opp": "The Capitol Encore Academy",
-    "res": null,
-    "score": null
+    "res": "L",
+    "score": "32-51"
    },
    {
     "date": "2026-12-10",
@@ -511,7 +511,7 @@
  },
  "basketball-ms-boys": {
   "label": "2026-27",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "games": [
    {
     "date": "2026-11-16",
@@ -542,8 +542,8 @@
     "time": "4:30PM",
     "ha": "home",
     "opp": "The Capitol Encore Academy",
-    "res": null,
-    "score": null
+    "res": "L",
+    "score": "24-73"
    },
    {
     "date": "2026-12-07",
@@ -685,7 +685,7 @@
  },
  "volleyball-boys-varsity": {
   "label": "2027",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "games": [
    {
     "date": "2027-03-11",

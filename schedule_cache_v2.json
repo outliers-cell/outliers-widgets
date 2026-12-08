@@ -697,7 +697,7 @@
    },
    {
     "date": "2027-03-12",
-    "time": null,
+    "time": "5:00PM",
     "ha": "away",
     "opp": "Cary Academy",
     "res": null,
@@ -716,6 +716,22 @@
     "time": "4:30PM",
     "ha": "away",
     "opp": "Ascend Leadership Academy",
+    "res": null,
+    "score": null
+   },
+   {
+    "date": "2027-03-23",
+    "time": "5:00PM",
+    "ha": "away",
+    "opp": "Wakefield",
+    "res": null,
+    "score": null
+   },
+   {
+    "date": "2027-03-25",
+    "time": "4:30PM",
+    "ha": "home",
+    "opp": "Mintz Christian Academy",
     "res": null,
     "score": null
    },
@@ -756,6 +772,22 @@
     "time": "4:30PM",
     "ha": "away",
     "opp": "Thales Academy Apex",
+    "res": null,
+    "score": null
+   },
+   {
+    "date": "2027-04-20",
+    "time": null,
+    "ha": "away",
+    "opp": "Mintz Christian Academy",
+    "res": null,
+    "score": null
+   },
+   {
+    "date": "2027-04-22",
+    "time": "5:00PM",
+    "ha": "home",
+    "opp": "Wakefield",
     "res": null,
     "score": null
    },

@@ -1,7 +1,7 @@
 {
  "volleyball-girls-varsity": {
   "label": "2026",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "games": [
    {
     "date": "2026-09-14",
@@ -23,7 +23,7 @@
  },
  "volleyball-girls-jv": {
   "label": "2026",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "games": [
    {
     "date": "2026-08-18",
@@ -173,7 +173,7 @@
  },
  "volleyball-girls-ms": {
   "label": "2026",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "games": [
    {
     "date": "2026-08-18",
@@ -315,7 +315,7 @@
  },
  "basketball-varsity-boys": {
   "label": "2026-27",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "games": [
    {
     "date": "2026-11-07",
@@ -401,7 +401,7 @@
  },
  "basketball-jv-boys": {
   "label": "2026-27",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "games": [
    {
     "date": "2026-11-07",
@@ -440,8 +440,8 @@
     "time": "5:30PM",
     "ha": "home",
     "opp": "Cornerstone Christian Academy",
-    "res": null,
-    "score": null
+    "res": "L",
+    "score": "46-69"
    },
    {
     "date": "2027-01-15",
@@ -511,7 +511,7 @@
  },
  "basketball-ms-boys": {
   "label": "2026-27",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "games": [
    {
     "date": "2026-11-16",
@@ -558,8 +558,8 @@
     "time": "4:30PM",
     "ha": "home",
     "opp": "Cornerstone Christian Academy",
-    "res": null,
-    "score": null
+    "res": "L",
+    "score": "26-44"
    },
    {
     "date": "2026-12-15",
@@ -685,7 +685,7 @@
  },
  "volleyball-boys-varsity": {
   "label": "2027",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "games": [
    {
     "date": "2027-03-11",

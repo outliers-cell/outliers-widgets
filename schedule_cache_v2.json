@@ -1,7 +1,7 @@
 {
  "volleyball-girls-varsity": {
   "label": "2026",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "games": [
    {
     "date": "2026-09-14",
@@ -23,7 +23,7 @@
  },
  "volleyball-girls-jv": {
   "label": "2026",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "games": [
    {
     "date": "2026-08-18",
@@ -173,7 +173,7 @@
  },
  "volleyball-girls-ms": {
   "label": "2026",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "games": [
    {
     "date": "2026-08-18",
@@ -315,7 +315,7 @@
  },
  "basketball-varsity-boys": {
   "label": "2026-27",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "games": [
    {
     "date": "2026-11-07",
@@ -401,7 +401,7 @@
  },
  "basketball-jv-boys": {
   "label": "2026-27",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "games": [
    {
     "date": "2026-11-07",
@@ -511,7 +511,7 @@
  },
  "basketball-ms-boys": {
   "label": "2026-27",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "games": [
    {
     "date": "2026-11-16",
@@ -685,8 +685,16 @@
  },
  "volleyball-boys-varsity": {
   "label": "2027",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "games": [
+   {
+    "date": "2027-03-02",
+    "time": "5:00PM",
+    "ha": "away",
+    "opp": "Hoke County",
+    "res": null,
+    "score": null
+   },
    {
     "date": "2027-03-11",
     "time": "4:00PM",
@@ -835,7 +843,7 @@
     "date": "2027-05-06",
     "time": null,
     "ha": "home",
-    "opp": "Sandhills Showdown At Camp Dixie, Pool Play Game 2",
+    "opp": "Sandhills Showdown At Camp Dixie, Pool Play Game 1",
     "res": null,
     "score": null
    },
@@ -843,7 +851,7 @@
     "date": "2027-05-06",
     "time": null,
     "ha": "home",
-    "opp": "Sandhills Showdown At Camp Dixie, Pool Play Game 1",
+    "opp": "Sandhills Showdown At Camp Dixie, Pool Play Game 2",
     "res": null,
     "score": null
    }
